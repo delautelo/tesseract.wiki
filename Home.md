@@ -1,6 +1,6 @@
 Welcome to the tesseract wiki!
-* Try the simple tesseract sample
-Reference: https://stackoverflow.com/questions/50951955/pytesseract-tesseractnotfound-error-tesseract-is-not-installed-or-its-not-i
+* Try the simple tesseract sample Reference: 
+https://stackoverflow.com/questions/50951955/pytesseract-tesseractnotfound-error-tesseract-is-not-installed-or-its-not-i
 1. Install Tesseract OCR ==> https://github.com/UB-Mannheim/tesseract/wiki
 2. Add Tesseract path to your System Environment. i.e. Edit system variables.
 3. Run pip install pytesseract and pip install tesseract
