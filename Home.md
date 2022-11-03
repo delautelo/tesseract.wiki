@@ -17,7 +17,7 @@ https://www.anbidev.com/python-virtual-environtment/
 #instal opencv
 http://saptaji.com/2021/06/09/instal-opencv-4-di-windows-10-64-bit/
 
-#install numpy
+#install numpy: 
 pip install numpy
 
 
